@@ -1,8 +1,14 @@
+# Java / Spring Boot / Maven
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+
+# (Opcional) Banco H2 local
+/data/*.db
+/data/*.mv.db
+/data/*.trace.db
 
 ### STS ###
 .apt_generated
@@ -31,3 +37,14 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### AL (Dynamics 365 Business Central) ###
+.alcache/
+.alpackages/
+.snapshots/
+.output/
+*.app
+rad.json
+*.g.xlf
+*.flf
+TestResults.xml
